@@ -102,3 +102,20 @@ Run 2026-09-23, `Demo_app_HR/`, Node v24.15.0, npm 11.18.0.
   peer mismatch is resolved — flagged for whoever next touches `package.json`, not fixed here
   (out of scope for this slice, and `package.json` was being edited by a concurrent session at
   the time of this run).
+
+Re-run 2026-12-10, after the Next.js 16.5.1 / React 19.3.1 security update. npm 11.18.0 on
+Node v22.19.0, against a Linux x64 glibc tree (`npm ci --os=linux --cpu=x64 --libc=glibc
+--ignore-scripts`), so the platform packages match the image. The same commands on the
+previous lock file reproduce the 2026-09-23 `sbom.cdx.json` byte for byte apart from
+`serialNumber` and `timestamp`.
+
+- `npm sbom --sbom-format cyclonedx --omit=dev` → **CycloneDX 1.5, 25 components**, committed as
+  `sbom.cdx.json`. The extra component is `@next/safe-image-optimization` (and its Linux x64
+  binary), a new dependency of `next`.
+- `npm audit --omit=dev` → **2 high**, both outside this update and both also reported against
+  the previous lock file: `zod@4.6.5` (GHSA-mrhx-c7xc-m3w5, fixed in 4.6.6) and
+  `source-map-js@1.2.1` via `postcss` (GHSA-68fv-2mgg-jv7q). The `next` and `sharp` advisories
+  the previous lock file had are gone.
+- The full-tree `npm sbom` still fails with `ESBOMPROBLEMS`: `eslint-config-next@16.5.1` supports
+  ESLint 10 by patching the same three plugins at run time, but their declared peer ranges still
+  stop at `eslint@^9`. The full-tree SBOM stays **NOT VERIFIED**.

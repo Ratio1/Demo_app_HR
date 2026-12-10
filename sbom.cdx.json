@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:a4428a11-4a18-48c6-b98b-969dab3b4cbb",
+  "serialNumber": "urn:uuid:d9e72fc5-29cf-4d5c-8d56-2a3c024c8324",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-09-23T05:55:39.986Z",
+    "timestamp": "2026-12-10T17:45:39.703Z",
     "lifecycles": [
       {
         "phase": "build"
@@ -69,19 +69,19 @@
       ]
     },
     {
-      "bom-ref": "@img/sharp-libvips-linux-x64@1.3.3",
+      "bom-ref": "@img/sharp-libvips-linux-x64@1.3.5",
       "type": "library",
       "name": "@img/sharp-libvips-linux-x64",
-      "version": "1.3.3",
+      "version": "1.3.5",
       "scope": "optional",
       "author": "Lovell Fuller <npm@lovell.info>",
       "description": "Prebuilt libvips and dependencies for use with sharp on Linux (glibc) x64",
-      "purl": "pkg:npm/%40img/sharp-libvips-linux-x64@1.3.3",
+      "purl": "pkg:npm/%40img/sharp-libvips-linux-x64@1.3.5",
       "properties": [],
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/@img/sharp-libvips-linux-x64/-/sharp-libvips-linux-x64-1.3.3.tgz"
+          "url": "https://registry.npmjs.org/@img/sharp-libvips-linux-x64/-/sharp-libvips-linux-x64-1.3.5.tgz"
         },
         {
           "type": "vcs",
@@ -95,7 +95,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "e2f2a6bc0b2df67ae8c1caaab8a140c992540e8954688a7cb9188dd2658582e275229942f7fa62b57b659e7954e1a6bf789c3727b8baed5fa9c142fec1919db0"
+          "content": "dd5183b1118519589dcfa00878b598c4d968eb2662cd5904af43b77607b1eabb0d1ed0a6ea38088fa6ec7927ce6a69fc36afc7730e8967d4f14d3e404a3cbe4a"
         }
       ],
       "licenses": [
@@ -107,19 +107,19 @@
       ]
     },
     {
-      "bom-ref": "@img/sharp-linux-x64@0.35.4",
+      "bom-ref": "@img/sharp-linux-x64@0.35.6",
       "type": "library",
       "name": "@img/sharp-linux-x64",
-      "version": "0.35.4",
+      "version": "0.35.6",
       "scope": "optional",
       "author": "Lovell Fuller <npm@lovell.info>",
       "description": "Prebuilt sharp for use with Linux (glibc) x64",
-      "purl": "pkg:npm/%40img/sharp-linux-x64@0.35.4",
+      "purl": "pkg:npm/%40img/sharp-linux-x64@0.35.6",
       "properties": [],
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/@img/sharp-linux-x64/-/sharp-linux-x64-0.35.4.tgz"
+          "url": "https://registry.npmjs.org/@img/sharp-linux-x64/-/sharp-linux-x64-0.35.6.tgz"
         },
         {
           "type": "vcs",
@@ -133,7 +133,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "f6abef100ba4f24f3d4df594a17da1b568db00c5fca7e3710a9a63a5c83993ac4cb2384140f4eca08877ea1f5075ee1646e1a925e6273a3768b039ff727bfe38"
+          "content": "cf7fd3cd5ec75b2d38bb260a27064fa1421b88a7858436427c36e74acf1089d717353f842169b94eabde60246a729377a6b759b06e2ba79f0899d3d95e678a41"
         }
       ],
       "licenses": [
@@ -145,19 +145,19 @@
       ]
     },
     {
-      "bom-ref": "@next/env@16.3.5",
+      "bom-ref": "@next/env@16.5.1",
       "type": "library",
       "name": "@next/env",
-      "version": "16.3.5",
+      "version": "16.5.1",
       "scope": "required",
       "author": "Next.js Team <support@vercel.com>",
       "description": "Next.js dotenv file loading",
-      "purl": "pkg:npm/%40next/env@16.3.5",
+      "purl": "pkg:npm/%40next/env@16.5.1",
       "properties": [],
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/@next/env/-/env-16.3.5.tgz"
+          "url": "https://registry.npmjs.org/@next/env/-/env-16.5.1.tgz"
         },
         {
           "type": "vcs",
@@ -167,7 +167,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "35611754332aa04a3492d994eaed2c136560d0b39cb03ecd9ce4c9368dff7c46937ec83e1756cc231b839906dd6b87b7c93210c15754444176c88b8c3aeb0ab6"
+          "content": "0f59b77b2be710acfb8b61ed62b720869ac4bd1e5618b23501f55a591989cdd5b2da096a89ba7daf4dd41a176ac91e5754a98b56f9fb780048bc30deeb6d8280"
         }
       ],
       "licenses": [
@@ -179,17 +179,91 @@
       ]
     },
     {
-      "bom-ref": "@next/swc-linux-x64-gnu@16.3.5",
+      "bom-ref": "@next/safe-image-optimization@0.0.5",
       "type": "library",
-      "name": "@next/swc-linux-x64-gnu",
-      "version": "16.3.5",
-      "scope": "optional",
-      "purl": "pkg:npm/%40next/swc-linux-x64-gnu@16.3.5",
+      "name": "@next/safe-image-optimization",
+      "version": "0.0.5",
+      "scope": "required",
+      "description": "A safer image optimization library for Node.js, built on memory-safe Rust decoders",
+      "purl": "pkg:npm/%40next/safe-image-optimization@0.0.5",
       "properties": [],
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/@next/swc-linux-x64-gnu/-/swc-linux-x64-gnu-16.3.5.tgz"
+          "url": "https://registry.npmjs.org/@next/safe-image-optimization/-/safe-image-optimization-0.0.5.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/vercel-labs/next-safe-image-optimization.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/vercel-labs/next-safe-image-optimization#readme"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2a5625184628f0973cd27d3440df5dd9400b3b957ddac93cfdbee2475fc0160544b6653e8172b9396092048b7e6b7fa350f7b8725397122f0b690b9754a11b2f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@next/safe-image-optimization-linux-x64-gnu@0.0.5",
+      "type": "library",
+      "name": "@next/safe-image-optimization-linux-x64-gnu",
+      "version": "0.0.5",
+      "scope": "optional",
+      "description": "The linux-x64-gnu worker binary for @next/safe-image-optimization.",
+      "purl": "pkg:npm/%40next/safe-image-optimization-linux-x64-gnu@0.0.5",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@next/safe-image-optimization-linux-x64-gnu/-/safe-image-optimization-linux-x64-gnu-0.0.5.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/vercel-labs/next-safe-image-optimization.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/vercel-labs/next-safe-image-optimization#readme"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "af104611205341d7e2b119a8f8581e4025653d6e4c40d2c6dc0e92491b1736f40a3bb2bde2379571ab8a342fead5754b6cbc4448123208497c1a7efae88a998b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@next/swc-linux-x64-gnu@16.5.1",
+      "type": "library",
+      "name": "@next/swc-linux-x64-gnu",
+      "version": "16.5.1",
+      "scope": "optional",
+      "purl": "pkg:npm/%40next/swc-linux-x64-gnu@16.5.1",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@next/swc-linux-x64-gnu/-/swc-linux-x64-gnu-16.5.1.tgz"
         },
         {
           "type": "vcs",
@@ -199,7 +273,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "347ff1cde8721c41561369e5719a27ed307fd3e1f8b217d60a2ed2d7391af35e5708e8490d8661a1e26d398cb4761d165515800955d2c86345172b6833152146"
+          "content": "626c5d5ddb2a3a11bbf246a85385d68b99c8babb7740c12be16d652bf7b73529c35647cdf15ec765ece4eb5a265ed0750f89f1adf56ff65dfd65dd8bfa49335d"
         }
       ],
       "licenses": [
@@ -285,19 +359,19 @@
       ]
     },
     {
-      "bom-ref": "@swc/helpers@0.5.23",
+      "bom-ref": "@swc/helpers@0.5.24",
       "type": "library",
       "name": "@swc/helpers",
-      "version": "0.5.23",
+      "version": "0.5.24",
       "scope": "required",
       "author": "강동윤 <kdy1997.dev@gmail.com>",
       "description": "External helpers for the swc project.",
-      "purl": "pkg:npm/%40swc/helpers@0.5.23",
+      "purl": "pkg:npm/%40swc/helpers@0.5.24",
       "properties": [],
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.23.tgz"
+          "url": "https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.24.tgz"
         },
         {
           "type": "vcs",
@@ -315,7 +389,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "e654ac30e4d751178f8250dfbee01052a9067a4f47836924b0e61acb69b4f9747ef9bd8d5982ffe2c5b2baf54122cf282a725ac64762f7085a2ffb2a375dda7f"
+          "content": "ead717a38900f078063bb01599ac01e7b4588bfa6204f6151d570ee9d5e35fe499c3c1a81e68b6eb6b29e2fd876b690d3fd0b1f38a9e8b6ef24fe7e34b597182"
         }
       ],
       "licenses": [
@@ -360,18 +434,22 @@
       ]
     },
     {
-      "bom-ref": "next@16.3.5",
+      "bom-ref": "next@16.5.1",
       "type": "library",
       "name": "next",
-      "version": "16.3.5",
+      "version": "16.5.1",
       "scope": "required",
       "description": "The React Framework",
-      "purl": "pkg:npm/next@16.3.5",
+      "purl": "pkg:npm/next@16.5.1",
       "properties": [],
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/next/-/next-16.3.5.tgz"
+          "url": "https://registry.npmjs.org/next/-/next-16.5.1.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "vercel/next.js"
         },
         {
           "type": "website",
@@ -381,7 +459,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "31db6c4e0cf27c23d12c2eae27598df1aa3b972278041d14e889e19f1de0b5ad5470221d1cadf2c4b1b413c39642d7960fcfd0d2a6fc039a3bc0968bf0cf72db"
+          "content": "c46c5f3f3f7e6040a9fc273d6b229a218bc027d42fb0721c237108d9d7df5f47f85d137a2494ce1aecacef3655bd03df6020b9b6eadac30f6a7e9523ae11821f"
         }
       ],
       "licenses": [
@@ -620,18 +698,18 @@
       ]
     },
     {
-      "bom-ref": "react@19.3.0",
+      "bom-ref": "react@19.3.1",
       "type": "library",
       "name": "react",
-      "version": "19.3.0",
+      "version": "19.3.1",
       "scope": "required",
       "description": "React is a JavaScript library for building user interfaces.",
-      "purl": "pkg:npm/react@19.3.0",
+      "purl": "pkg:npm/react@19.3.1",
       "properties": [],
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/react/-/react-19.3.0.tgz"
+          "url": "https://registry.npmjs.org/react/-/react-19.3.1.tgz"
         },
         {
           "type": "vcs",
@@ -645,7 +723,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "13c2d471bb415addb46db9766281dfc7864305dc554df38ab42667f5c0d227897afe7ba8029729201723e3bb76c19a155fc836647b8c1db892860091d53e52a2"
+          "content": "40d85676dee7ae05565901b9f10b86b004778efdc76dee266f8bf3ef0d9cb271dabdc89926075ad423cd6a5745e9e571bfdd2e7778d45e92a51cbebd80edfccb"
         }
       ],
       "licenses": [
@@ -657,18 +735,18 @@
       ]
     },
     {
-      "bom-ref": "react-dom@19.3.0",
+      "bom-ref": "react-dom@19.3.1",
       "type": "library",
       "name": "react-dom",
-      "version": "19.3.0",
+      "version": "19.3.1",
       "scope": "required",
       "description": "React package for working with the DOM.",
-      "purl": "pkg:npm/react-dom@19.3.0",
+      "purl": "pkg:npm/react-dom@19.3.1",
       "properties": [],
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/react-dom/-/react-dom-19.3.0.tgz"
+          "url": "https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz"
         },
         {
           "type": "vcs",
@@ -686,7 +764,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "24393c76089fe753a31680c4ef4f8e4fd202c98afeebd1e59a284dc29d7e36c7db9dadede6c22209af59264b43990e3fd5bfeb9f6ea1200476b985c332be6bd1"
+          "content": "6346c0473e77961102d4d302012b34fe3f9f681ff3aaddd1f21a6f8357bcfbad59549e142f451d0b87016d77d931c22e86b7e07882d32def9978109abd03ed29"
         }
       ],
       "licenses": [
@@ -739,19 +817,19 @@
       ]
     },
     {
-      "bom-ref": "sharp@0.35.4",
+      "bom-ref": "sharp@0.35.6",
       "type": "library",
       "name": "sharp",
-      "version": "0.35.4",
+      "version": "0.35.6",
       "scope": "optional",
       "author": "Lovell Fuller <npm@lovell.info>",
       "description": "High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, GIF, AVIF and TIFF images",
-      "purl": "pkg:npm/sharp@0.35.4",
+      "purl": "pkg:npm/sharp@0.35.6",
       "properties": [],
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/sharp/-/sharp-0.35.4.tgz"
+          "url": "https://registry.npmjs.org/sharp/-/sharp-0.35.6.tgz"
         },
         {
           "type": "vcs",
@@ -765,7 +843,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "9fefbc5d6723fa308eaf620e97b87c2db2a71810d8e1a3db9a9acc38d04d15d9f42265eaa4656fe739620ecd15f476e66c240ba5bba8d9e8fdac0a0e413bcc0c"
+          "content": "e8c4f1dbf0622ad288aa6606e3d468be36b0f694a4fc233cc380f2ea03023c52b0f99a4afe2730209427106964233091f874b86ab501cf134ceac13d0a037278"
         }
       ],
       "licenses": [
@@ -777,19 +855,19 @@
       ]
     },
     {
-      "bom-ref": "semver@7.8.5",
+      "bom-ref": "semver@7.8.6",
       "type": "library",
       "name": "semver",
-      "version": "7.8.5",
+      "version": "7.8.6",
       "scope": "optional",
       "author": "GitHub Inc.",
       "description": "The semantic version parser used by npm.",
-      "purl": "pkg:npm/semver@7.8.5",
+      "purl": "pkg:npm/semver@7.8.6",
       "properties": [],
       "externalReferences": [
         {
           "type": "distribution",
-          "url": "https://registry.npmjs.org/semver/-/semver-7.8.5.tgz"
+          "url": "https://registry.npmjs.org/semver/-/semver-7.8.6.tgz"
         },
         {
           "type": "vcs",
@@ -799,7 +877,7 @@
       "hashes": [
         {
           "alg": "SHA-512",
-          "content": "63bfca0ec6fc2e3a28669c1aa86cae94ee8342592c8029dc7211c693eb19218e1206f52870c044147e54af57c8e1d57e26f974c3a723bee71a222e34a6e462a0"
+          "content": "f65a52494e0c972de6aedaeec0bb3578b2bafa0cdbcea78117044d8c88c4fbd2ee0e959d61cb6b4254377a3d489608bb8249e9b134673e82cff03a421ea1c827"
         }
       ],
       "licenses": [
@@ -876,48 +954,6 @@
           }
         }
       ]
-    },
-    {
-      "bom-ref": "tslib@2.8.1",
-      "type": "library",
-      "name": "tslib",
-      "version": "2.8.1",
-      "scope": "required",
-      "author": "Microsoft Corp.",
-      "description": "Runtime library for TypeScript helper functions",
-      "purl": "pkg:npm/tslib@2.8.1",
-      "properties": [],
-      "externalReferences": [
-        {
-          "type": "distribution",
-          "url": "https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz"
-        },
-        {
-          "type": "vcs",
-          "url": "https://github.com/Microsoft/tslib.git"
-        },
-        {
-          "type": "website",
-          "url": "https://www.typescriptlang.org/"
-        },
-        {
-          "type": "issue-tracker",
-          "url": "https://github.com/Microsoft/TypeScript/issues"
-        }
-      ],
-      "hashes": [
-        {
-          "alg": "SHA-512",
-          "content": "a0916ef781d06fe29576e49440bef09e99aa9df98bb0e03f9c087a6fa107d30084a0ad3f98f79753a737c0a0d5f373243ae1cf447b525ca294f7d2016b34bfdb"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "id": "0BSD"
-          }
-        }
-      ]
     }
   ],
   "dependencies": [
@@ -925,10 +961,10 @@
       "ref": "demo-app-hr@0.1.0",
       "dependsOn": [
         "@node-rs/argon2@2.2.1",
-        "next@16.3.5",
+        "next@16.5.1",
         "pg@8.23.0",
-        "react@19.3.0",
-        "react-dom@19.3.0"
+        "react@19.3.1",
+        "react-dom@19.3.1"
       ]
     },
     {
@@ -936,21 +972,31 @@
       "dependsOn": []
     },
     {
-      "ref": "@img/sharp-libvips-linux-x64@1.3.3",
+      "ref": "@img/sharp-libvips-linux-x64@1.3.5",
       "dependsOn": []
     },
     {
-      "ref": "@img/sharp-linux-x64@0.35.4",
+      "ref": "@img/sharp-linux-x64@0.35.6",
       "dependsOn": [
-        "@img/sharp-libvips-linux-x64@1.3.3"
+        "@img/sharp-libvips-linux-x64@1.3.5"
       ]
     },
     {
-      "ref": "@next/env@16.3.5",
+      "ref": "@next/env@16.5.1",
       "dependsOn": []
     },
     {
-      "ref": "@next/swc-linux-x64-gnu@16.3.5",
+      "ref": "@next/safe-image-optimization@0.0.5",
+      "dependsOn": [
+        "@next/safe-image-optimization-linux-x64-gnu@0.0.5"
+      ]
+    },
+    {
+      "ref": "@next/safe-image-optimization-linux-x64-gnu@0.0.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "@next/swc-linux-x64-gnu@16.5.1",
       "dependsOn": []
     },
     {
@@ -964,26 +1010,25 @@
       "dependsOn": []
     },
     {
-      "ref": "@swc/helpers@0.5.23",
-      "dependsOn": [
-        "tslib@2.8.1"
-      ]
+      "ref": "@swc/helpers@0.5.24",
+      "dependsOn": []
     },
     {
       "ref": "client-only@0.0.1",
       "dependsOn": []
     },
     {
-      "ref": "next@16.3.5",
+      "ref": "next@16.5.1",
       "dependsOn": [
-        "react@19.3.0",
-        "react-dom@19.3.0",
-        "@next/env@16.3.5",
-        "@swc/helpers@0.5.23",
+        "react@19.3.1",
+        "react-dom@19.3.1",
+        "@next/env@16.5.1",
+        "@next/safe-image-optimization@0.0.5",
+        "@swc/helpers@0.5.24",
         "postcss@8.5.23",
         "styled-jsx@5.1.6",
-        "sharp@0.35.4",
-        "@next/swc-linux-x64-gnu@16.3.5"
+        "sharp@0.35.6",
+        "@next/swc-linux-x64-gnu@16.5.1"
       ]
     },
     {
@@ -1020,13 +1065,13 @@
       ]
     },
     {
-      "ref": "react@19.3.0",
+      "ref": "react@19.3.1",
       "dependsOn": []
     },
     {
-      "ref": "react-dom@19.3.0",
+      "ref": "react-dom@19.3.1",
       "dependsOn": [
-        "react@19.3.0",
+        "react@19.3.1",
         "scheduler@0.28.0"
       ]
     },
@@ -1035,16 +1080,16 @@
       "dependsOn": []
     },
     {
-      "ref": "sharp@0.35.4",
+      "ref": "sharp@0.35.6",
       "dependsOn": [
         "@img/colour@1.1.0",
-        "semver@7.8.5",
-        "@img/sharp-libvips-linux-x64@1.3.3",
-        "@img/sharp-linux-x64@0.35.4"
+        "semver@7.8.6",
+        "@img/sharp-libvips-linux-x64@1.3.5",
+        "@img/sharp-linux-x64@0.35.6"
       ]
     },
     {
-      "ref": "semver@7.8.5",
+      "ref": "semver@7.8.6",
       "dependsOn": []
     },
     {
@@ -1054,13 +1099,9 @@
     {
       "ref": "styled-jsx@5.1.6",
       "dependsOn": [
-        "react@19.3.0",
+        "react@19.3.1",
         "client-only@0.0.1"
       ]
-    },
-    {
-      "ref": "tslib@2.8.1",
-      "dependsOn": []
     }
   ]
 }

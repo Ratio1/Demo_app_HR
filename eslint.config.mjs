@@ -70,10 +70,6 @@ const eslintConfig = defineConfig([
   ]),
   {
     name: "demo-app-hr/project-rules",
-    // Pinned explicitly: the eslint-plugin-react bundled with eslint-config-next 16.3.5
-    // detects the React version through an ESLint 9 context API that ESLint 10 removed, and
-    // crashes on every file unless the version is given here.
-    settings: { react: { version: "19.3.0" } },
     rules: {
       "no-restricted-syntax": ["error", ...restrictedSyntax],
       "no-restricted-imports": [

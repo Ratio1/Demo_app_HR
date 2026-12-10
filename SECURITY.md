@@ -65,7 +65,9 @@ of the shared development server, not a production trust root (`DEPLOY.md`).
   `RESOURCE_TESTS.md`, and it is not that gate.
 - Image, secret and SAST scans and authenticated DAST. D8 replaced them with `npm audit` and a
   CycloneDX SBOM (slice 5 part S; `RESOURCE_TESTS.md` "Dependency audit"). `npm audit --omit=dev`
-  found 0 vulnerabilities. The SBOM (`sbom.cdx.json`, CycloneDX 1.5, 24 components) covers
+  found 0 vulnerabilities on 2026-09-23; the 2026-12-10 re-run reports 2 high advisories, in
+  `zod` and `source-map-js`, not yet addressed. The SBOM (`sbom.cdx.json`, CycloneDX 1.5,
+  25 components since the 2026-12-10 re-run) covers
   **production dependencies only** (`--omit=dev`); the full-tree `npm sbom` fails with
   `ESBOMPROBLEMS`, so a complete SBOM is NOT VERIFIED.
 - The OWASP ASVS 5.0.0 Level 2 mapping. This page replaces it (D8); no ASVS ids are claimed.
